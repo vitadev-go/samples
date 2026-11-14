@@ -1,0 +1,13 @@
+{
+  "title": "TinyGo Vita Controller",
+  "title_id": "TGOS00002",
+  "version": "01.00",
+  "output": "controller",
+  "package": ".",
+  "build_dir": "build/vitago",
+  "target": "vita",
+  "libraries": [
+    "SceDisplay_stub",
+    "SceCtrl_stub"
+  ]
+}

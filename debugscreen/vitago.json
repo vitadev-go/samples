@@ -1,0 +1,13 @@
+{
+  "title": "TinyGo Vita Debug Screen",
+  "title_id": "TGOS00001",
+  "version": "01.00",
+  "output": "debugscreen",
+  "package": ".",
+  "build_dir": "build/vitago",
+  "target": "vita",
+  "libraries": [
+    "SceKernelModulemgr_stub",
+    "SceDisplay_stub"
+  ]
+}
