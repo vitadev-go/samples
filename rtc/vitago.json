@@ -1,0 +1,13 @@
+{
+  "title": "TinyGo Vita RTC Sample",
+  "title_id": "TGOS00004",
+  "version": "01.00",
+  "output": "rtc",
+  "package": ".",
+  "build_dir": "build/vitago",
+  "target": "vita",
+  "libraries": [
+    "SceDisplay_stub",
+    "SceRtc_stub"
+  ]
+}

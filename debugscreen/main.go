@@ -8,7 +8,7 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/vitadev-go/vitasdk-go/vita/modulemgr"
+	"github.com/vitadev-go/vitasdk-go/vita/kernel/modulemgr"
 	"github.com/vitadev-go/vitasdk-samples/common/debugscreen"
 )
 

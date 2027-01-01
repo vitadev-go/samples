@@ -1,0 +1,13 @@
+{
+  "title": "TinyGo Vita Touch Sample",
+  "title_id": "TGOS00006",
+  "version": "01.00",
+  "output": "touch",
+  "package": ".",
+  "build_dir": "build/vitago",
+  "target": "vita",
+  "libraries": [
+    "SceDisplay_stub",
+    "SceTouch_stub"
+  ]
+}

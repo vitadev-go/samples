@@ -1,0 +1,17 @@
+{
+  "title": "TinyGo Vita TCP HTTP Sample",
+  "title_id": "TGOS00003",
+  "version": "01.00",
+  "output": "net",
+  "package": ".",
+  "build_dir": "build/vitago",
+  "target": "vita",
+  "libraries": [
+    "SceDisplay_stub",
+    "SceSysmem_stub",
+    "SceSysmodule_stub",
+    "SceNet_stub",
+    "SceNetCtl_stub"
+  ],
+  "linker_flags": ["-lm"]
+}

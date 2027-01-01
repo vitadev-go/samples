@@ -1,0 +1,14 @@
+{
+  "title": "TinyGo Vita Power Sample",
+  "title_id": "TGOS00005",
+  "version": "01.00",
+  "output": "power",
+  "package": ".",
+  "build_dir": "build/vitago",
+  "target": "vita",
+  "libraries": [
+    "SceDisplay_stub",
+    "ScePower_stub",
+    "SceCtrl_stub"
+  ]
+}

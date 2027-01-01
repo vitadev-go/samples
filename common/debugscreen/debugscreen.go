@@ -7,7 +7,7 @@ import (
 	"unsafe"
 
 	"github.com/vitadev-go/vitasdk-go/vita/display"
-	"github.com/vitadev-go/vitasdk-go/vita/sysmem"
+	"github.com/vitadev-go/vitasdk-go/vita/kernel/sysmem"
 )
 
 const (
